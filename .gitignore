@@ -1,0 +1,17 @@
+# Large datasets & local SQLite database
+data/
+*.csv
+*.xlsx
+*.db
+*.sqlite3
+
+# Python & VS Code artifacts
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
